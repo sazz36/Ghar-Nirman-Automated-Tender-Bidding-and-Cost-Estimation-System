@@ -1,0 +1,204 @@
+/* Global Design System (keeps existing green brand colors) */
+
+:root {
+  /* Typography */
+  --font-family-base: "Outfit", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.8rem;
+  --font-size-md: 0.9rem;
+  --font-size-lg: 1rem;
+  --font-size-xl: 1.25rem;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+
+  /* Radius & elevation (reuses existing style language) */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  --elevation-sm: 0 1px 3px rgba(15, 23, 42, 0.1);
+  --elevation-md: 0 4px 12px rgba(15, 23, 42, 0.12);
+  --elevation-lg: 0 12px 30px rgba(15, 23, 42, 0.15);
+
+  /* Layout */
+  --sidebar-width: 280px;
+  --content-max-width: 1280px;
+
+  /* Transitions */
+  --transition-fast: all 0.15s ease-out;
+  --transition-base: all 0.25s ease;
+}
+
+/* Utility layout helpers */
+.layout-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  background: #f5f5f5;
+}
+
+.card-shell {
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--elevation-md);
+  padding: var(--space-5);
+}
+
+.card-shell--auth {
+  max-width: 420px;
+  width: 100%;
+}
+
+.card-shell--dashboard {
+  max-width: var(--content-max-width);
+  width: 100%;
+}
+
+/* Compact, consistent form controls */
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin-bottom: var(--space-3);
+}
+
+.form-label {
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: #4b5563;
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: 0.55rem 0.9rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid #e2e8f0;
+  font-size: var(--font-size-sm);
+  font-family: var(--font-family-base);
+  background-color: #f9fafb;
+  transition: var(--transition-fast);
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: #556b2f;
+  box-shadow: 0 0 0 2px rgba(85, 107, 47, 0.18);
+  background-color: #ffffff;
+}
+
+/* Admin-grade table styling */
+.table-shell {
+  width: 100%;
+  border-radius: var(--radius-md);
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  box-shadow: var(--elevation-sm);
+  overflow: hidden;
+}
+
+.table-shell table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--font-size-sm);
+}
+
+.table-shell thead {
+  background: #f3f4f6;
+}
+
+.table-shell th,
+.table-shell td {
+  padding: 0.6rem 0.85rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.table-shell th {
+  font-weight: 600;
+  color: #374151;
+  white-space: nowrap;
+}
+
+.table-shell tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* Compact button utilities (keeps existing green palette) */
+.btn-sm {
+  font-size: var(--font-size-sm);
+  padding: 0.4rem 0.9rem;
+  border-radius: var(--radius-sm);
+}
+
+.btn-xs {
+  font-size: var(--font-size-xs);
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius-xs);
+}
+
+.btn-primary-solid {
+  background: linear-gradient(135deg, #556b2f, #6b8e23);
+  color: #ffffff;
+  border: none;
+  box-shadow: 0 2px 8px rgba(85, 107, 47, 0.3);
+  transition: var(--transition-fast);
+}
+
+.btn-primary-solid:hover {
+  background: linear-gradient(135deg, #6b8e23, #556b2f);
+  transform: translateY(-1px);
+}
+
+.btn-ghost {
+  background: transparent;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  color: #4b5563;
+}
+
+.btn-ghost:hover {
+  background: rgba(148, 163, 184, 0.06);
+}
+
+/* Modal shell */
+.modal-shell {
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--elevation-lg);
+  padding: var(--space-5);
+  max-width: 640px;
+  width: 100%;
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-3);
+}
+
+.modal-title {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  color: #111827;
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+

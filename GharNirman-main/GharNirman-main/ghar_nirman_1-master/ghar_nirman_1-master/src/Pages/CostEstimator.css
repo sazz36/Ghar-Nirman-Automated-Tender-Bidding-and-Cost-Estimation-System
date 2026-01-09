@@ -1,0 +1,234 @@
+/* CostEstimator.css - aligned with global theme and compact UI */
+
+.estimator-page {
+  padding: 2rem 1rem;
+}
+
+.estimator-container {
+  width: 100%;
+}
+
+.estimator-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+.estimator-header h1 {
+  font-size: 1.4rem;
+  margin: 0 0 0.5rem 0;
+  color: #111827;
+}
+
+.estimator-header p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.estimator-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 900px) {
+  .estimator-grid {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.3fr);
+  }
+}
+
+.estimator-form-panel,
+.estimator-result-panel {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+  padding: 1.25rem;
+  border: 1px solid #e5e7eb;
+}
+
+.estimator-form-panel h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1rem;
+  color: #111827;
+}
+
+.input-grid {
+  display: grid;
+  gap: 0.9rem;
+}
+
+@media (min-width: 600px) {
+  .input-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.input-group label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  padding: 0.5rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  font-size: 0.85rem;
+  background-color: #f9fafb;
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  outline: none;
+  border-color: #556b2f;
+  box-shadow: 0 0 0 2px rgba(85, 107, 47, 0.18);
+  background-color: #ffffff;
+}
+
+.checkbox-group label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.checkbox-group input[type='checkbox'] {
+  width: 14px;
+  height: 14px;
+}
+
+.field-error {
+  color: #dc2626;
+  font-size: 0.75rem;
+}
+
+.estimator-actions {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.estimator-actions .btn-primary {
+  background: linear-gradient(135deg, #556b2f, #6b8e23);
+  color: #ffffff;
+  border-radius: 999px;
+  border: none;
+  padding-inline: 1.4rem;
+}
+
+.estimator-actions .btn-primary:hover {
+  background: linear-gradient(135deg, #6b8e23, #556b2f);
+}
+
+.result-placeholder {
+  text-align: left;
+}
+
+.result-placeholder h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+  color: #111827;
+}
+
+.result-placeholder p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.result-summary {
+  display: grid;
+  gap: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 700px) {
+  .result-summary {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.summary-card {
+  background: #f9fafb;
+  border-radius: 10px;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid #e5e7eb;
+}
+
+.summary-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #6b7280;
+}
+
+.summary-value {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.summary-range {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.summary-sub {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.result-breakdown {
+  margin-top: 0.5rem;
+}
+
+.result-breakdown table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.result-breakdown th,
+.result-breakdown td {
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+}
+
+.result-breakdown thead {
+  background: #f3f4f6;
+}
+
+.disclaimer {
+  margin-top: 0.75rem;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+@media (max-width: 600px) {
+  .estimator-page {
+    padding-inline: 0.5rem;
+  }
+
+  .estimator-form-panel,
+  .estimator-result-panel {
+    padding: 1rem;
+  }
+}
